@@ -1,0 +1,46 @@
+# Exclude node_modules (will be installed in container)
+node_modules/
+
+# Exclude environment files (use docker-compose env vars)
+.env
+.env.*
+!.env.example
+
+# Exclude git files
+.git/
+.gitignore
+.gitattributes
+
+# Exclude Docker files
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+
+# Exclude IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Exclude test files
+*.test.js
+*.spec.js
+__tests__/
+coverage/
+
+# Exclude logs
+logs/
+*.log
+npm-debug.log*
+
+# Exclude documentation
+README.md
+*.md
+docs/
+
+# Exclude CI/CD files
+.github/
+.gitlab-ci.yml
+.travis.yml
