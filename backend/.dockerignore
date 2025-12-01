@@ -1,0 +1,50 @@
+# Exclude node_modules
+node_modules/
+
+# Exclude build output 
+dist/
+build/
+
+# Exclude environment files
+.env
+.env.*
+!.env.example
+
+# Exclude git files
+.git/
+.gitignore
+.gitattributes
+
+# Exclude Docker files
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+
+# Exclude IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Exclude test files
+*.test.ts
+*.spec.ts
+__tests__/
+coverage/
+
+# Exclude logs
+logs/
+*.log
+npm-debug.log*
+
+# Exclude documentation
+README.md
+*.md
+docs/
+
+# Exclude CI/CD files
+.github/
+.gitlab-ci.yml
+.travis.yml
