@@ -47,6 +47,7 @@ The system must be containerized, secure, optimized, and maintain data persisten
 ```
 
 **Key Points:**
+
 - Gateway is the only service exposed to external clients (port 5921)
 - All external requests must go through the Gateway
 - Backend and MongoDB should not be exposed to public network
@@ -94,6 +95,7 @@ The system must be containerized, secure, optimized, and maintain data persisten
 ## 📦 Quick Start
 
 ### Prerequisites
+
 - Docker and Docker Compose installed
 - Make utility installed
 - Git
@@ -101,12 +103,14 @@ The system must be containerized, secure, optimized, and maintain data persisten
 ### Development Setup
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/sisayeedcse/CuetFest2025-Preli.git
 cd CuetFest2025-Preli
 ```
 
 2. Create `.env` file in the root directory:
+
 ```env
 MONGO_INITDB_ROOT_USERNAME=admin
 MONGO_INITDB_ROOT_PASSWORD=securepassword
@@ -118,11 +122,13 @@ NODE_ENV=development
 ```
 
 3. Start development environment:
+
 ```bash
 make dev-up
 ```
 
 4. Check logs:
+
 ```bash
 make dev-logs
 ```
@@ -150,13 +156,14 @@ MONGO_INITDB_ROOT_PASSWORD=
 MONGO_URI=
 MONGO_DATABASE=
 BACKEND_PORT=3847 # DO NOT CHANGE
-GATEWAY_PORT=5921 # DO NOT CHANGE 
+GATEWAY_PORT=5921 # DO NOT CHANGE
 NODE_ENV=
 ```
 
 ## 📝 Available Make Commands
 
 ### Development
+
 - `make dev-up` - Start development environment
 - `make dev-down` - Stop development environment
 - `make dev-build` - Build development containers
@@ -167,12 +174,14 @@ NODE_ENV=
 - `make mongo-shell` - Open MongoDB shell
 
 ### Production
+
 - `make prod-up` - Start production environment
 - `make prod-down` - Stop production environment
 - `make prod-build` - Build production containers
 - `make prod-logs` - View production logs
 
 ### Utilities
+
 - `make health` - Check service health
 - `make status` - Show running containers
 - `make clean` - Remove containers and networks
@@ -182,7 +191,7 @@ NODE_ENV=
 
 - Separate Dev and Prod configs
 - Data Persistence
-- Follow security basics (limit network exposure, sanitize input) 
+- Follow security basics (limit network exposure, sanitize input)
 - Docker Image Optimization
 - Makefile CLI Commands for smooth dev and prod deploy experience (TRY TO COMPLETE THE COMMANDS COMMENTED IN THE Makefile)
 
@@ -195,11 +204,13 @@ Use the following curl commands to test your implementation.
 ### Health Checks
 
 Check gateway health:
+
 ```bash
 curl http://localhost:5921/health
 ```
 
 Check backend health via gateway:
+
 ```bash
 curl http://localhost:5921/api/health
 ```
@@ -207,6 +218,7 @@ curl http://localhost:5921/api/health
 ### Product Management
 
 Create a product:
+
 ```bash
 curl -X POST http://localhost:5921/api/products \
   -H 'Content-Type: application/json' \
@@ -214,6 +226,7 @@ curl -X POST http://localhost:5921/api/products \
 ```
 
 Get all products:
+
 ```bash
 curl http://localhost:5921/api/products
 ```
@@ -221,6 +234,7 @@ curl http://localhost:5921/api/products
 ### Security Test
 
 Verify backend is not directly accessible (should fail or be blocked):
+
 ```bash
 curl http://localhost:3847/api/products
 ```
@@ -236,14 +250,17 @@ curl http://localhost:3847/api/products
 ## Submission Process
 
 1. **Fork the Repository**
+
    - Fork this repository to your GitHub account
    - The repository must remain **private** during the contest
 
 2. **Make Repository Public**
+
    - In the **last 5 minutes** of the contest, make your repository **public**
    - Repositories that remain private after the contest ends will not be evaluated
 
 3. **Submit Repository URL**
+
    - Submit your repository URL at [arena.bongodev.com](https://arena.bongodev.com)
    - Ensure the URL is correct and accessible
 
@@ -275,6 +292,7 @@ Good luck!
 ## 👨‍💻 Author
 
 **Sisay Eed**
+
 - GitHub: [@sisayeedcse](https://github.com/sisayeedcse)
 - Repository: [CuetFest2025-Preli](https://github.com/sisayeedcse/CuetFest2025-Preli)
 
